@@ -6,11 +6,11 @@ MCA Elective - Cloud Computing Project
 https://pratikshakaikade.github.io/cloud-quiz/
 
 ## Team Members
-1. Pratiksha Kaikade - Project Leader
-2. Partner 1 - 
-3. Partner 2 - 
-4. Partner 3 - 
-5. Partner 4 - 
+1. Pratiksha Kaikade
+2. Vaibhavi Kakade
+3. Shweta Erande
+4. Anushka Jagtap
+5. Anushka Jadhav 
 
 ## About Project
 This is a simple Quiz Website on Cloud Computing.
