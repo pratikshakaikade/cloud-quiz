@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Computing Quiz</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="container">
+        <h1>☁️ Cloud Computing Quiz</h1>
+        <p class="subtitle">MCA Elective Project | By Pratiksha Kaikade</p>
+
+        <div id="start-screen">
+            <p>10 Questions | Cloud Computing</p>
+            <button onclick="startQuiz()">Start Quiz</button>
+        </div>
+
+        <div id="quiz-screen" style="display:none;">
+            <p id="question-no"></p>
+            <h2 id="question"></h2>
+            <div id="options"></div>
+            <button onclick="nextQuestion()">Next ➡️</button>
+        </div>
+
+        <div id="result-screen" style="display:none;">
+            <h2>Your Score</h2>
+            <h1 id="score"></h1>
+            <p id="message"></p>
+            <button onclick="location.reload()">Restart 🔄</button>
+        </div>
+    </div>
+    <script src="cloud.js"></script>
+</body>
+</html>
